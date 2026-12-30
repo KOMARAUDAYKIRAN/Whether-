@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tasty Restaurant · Uday Kiran</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(92%,1050px);background:#f1f5fa;color:#122744;font:16px/1.55 system-ui,sans-serif}header,footer,.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}header,footer{padding:22px 0;font-weight:650;font-size:14px}header{border-bottom:1px solid #ccd7e8}a{color:#194caa;text-underline-offset:4px}h1{font-size:clamp(32px,5vw,58px);letter-spacing:-.05em;line-height:1.1;margin:46px 0 14px}h2{margin:0 0 12px;letter-spacing:-.035em}p{margin:8px 0 18px;color:#415570}.lead{max-width:740px;font-size:18px;margin-bottom:28px}section,article{background:white;border:1px solid #dce4ef;border-radius:18px;padding:clamp(15px,3vw,30px);margin-bottom:16px;overflow:auto}button,input,select,textarea{font:inherit;border-radius:9px;padding:10px 15px;border:1px solid #b3c4db;max-width:100%;min-width:0}input,textarea{flex:1}button{background:#204ec3;color:white;font-weight:600;cursor:pointer;border:0}button:hover{background:#17398a}button:disabled{background:#647795;cursor:default}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:12px}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:13px 10px;border-bottom:1px solid #dde6f4}th{color:#405b78;background:#f2f6fa}small{color:#536985}strong.big{font-size:34px;display:block}footer{margin-top:20px;border-top:1px solid #ccd7e8}form{display:flex;gap:10px;flex-wrap:wrap}output{display:block;margin:10px 0}label{font-weight:600}button:focus-visible,a:focus-visible{outline:3px solid #e99436} [hidden]{display:none!important}</style>
+<header><a href="https://komaraudaykiran.github.io/portfolio/">Uday Kiran Komara</a><a href="https://github.com/KOMARAUDAYKIRAN/Whether-">View repository</a></header>
+<main><h1>Tasty Restaurant</h1><p class="lead">An interactive version of my first HTML menu exercise. Prices are in Indian rupees.</p><section><div class="row"><h2>Menu</h2><select id="cat" aria-label="Choose category"><option value="">All categories</option></select></div><table>
+        <tr>
+            <th>Item Name</th>
+            <th>Category</th>
+            <th>Price (₹)</th>
+        </tr>
+        <tr>
+            <td>Paneer Butter Masala</td>
+            <td>Main Course</td>
+            <td>220</td>
+        </tr>
+        <tr>
+            <td>Veg Biryani</td>
+            <td>Main Course</td>
+            <td>180</td>
+        </tr>
+        <tr>
+            <td>Masala Dosa</td>
+            <td>Breakfast</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>Cold Coffee</td>
+            <td>Beverages</td>
+            <td>120</td>
+        </tr>
+    </table></section></main><footer><a href="https://komaraudaykiran.github.io/portfolio/#projects">More projects</a><a href="https://github.com/KOMARAUDAYKIRAN/Whether-/tree/gh-pages">Demo source</a></footer><script>const $=id=>document.getElementById(id);
+const rows=[...document.querySelectorAll('tr')].slice(1);for(const name of new Set(rows.map(r=>r.cells[1].textContent)))$('cat').add(new Option(name,name));$('cat').onchange=()=>rows.forEach(r=>r.hidden=!!$('cat').value&&r.cells[1].textContent!==$('cat').value)</script></html>
